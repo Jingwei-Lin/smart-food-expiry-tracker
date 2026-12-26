@@ -159,7 +159,7 @@ If you can't finish something in time, someone else might.
 6. Under **Food to bring**, tick the food you're taking. All your food that's still in date is listed, soonest expiry first.
 7. Once you've handed it over, tap **Mark 1 item as donated** (or however many you ticked). The food leaves Home and counts as donated in your summary. Tap **Done**.
 
-<img src="images/10-donation-points.png" alt="Donation points within 10 km of Erskineville, closest first, with addresses and opening hours" width="250">
+<img src="images/10-donation-points.png" alt="Donation points within 10 km, closest first, with addresses and opening hours. The place name and the distances are covered" width="250">
 
 **Looking somewhere else?** Tap the place name at the top, type a suburb, and tap it in the list of suggestions. Tap **Use my current location** to come back to places near you.
 
