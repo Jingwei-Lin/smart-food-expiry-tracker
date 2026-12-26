@@ -75,3 +75,10 @@ $RECYCLE.BIN/
 .AppleDouble
 .LSOverride
 ._*
+
+# doc/ holds rewritten notes only: Markdown and cleaned images
+/doc/**
+!/doc/**/
+!/doc/**/*.md
+!/doc/images/*.png
+!/doc/images/*.svg
