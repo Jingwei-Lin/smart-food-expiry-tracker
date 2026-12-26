@@ -86,18 +86,16 @@ Also worth knowing:
 ### Step by step
 
 1. **Get the code.** Do one of these:
-   - download the source zip from the `v2.0` release on the repository's **Releases** page, and unzip it;
-   - clone it over HTTPS:
+   - download the source zip from the `v2.0` release on the repository's **Releases** page, and unzip it (its folder is called `smart-food-expiry-tracker-2.0`);
+   - clone it:
+
      ```bash
-     git clone https://github.sydney.edu.au/COMP5216-2026-S2/COMP5216-2026-GP-23.git
+     git clone https://github.com/Jingwei-Lin/smart-food-expiry-tracker.git
      ```
-   - or, if you have an SSH key set up on the university GitHub, clone it over SSH instead:
-     ```bash
-     git clone git@github.sydney.edu.au:COMP5216-2026-S2/COMP5216-2026-GP-23.git
-     ```
+
 2. **Open the app folder.** Run the following commands from `app/`, not the repository root:
    ```bash
-   cd COMP5216-2026-GP-23/app
+   cd smart-food-expiry-tracker/app
    ```
 3. **Install the dependencies** (a few minutes the first time):
    ```bash
@@ -132,7 +130,7 @@ The app's own launcher icon and splash screen only show in a development build (
 
 **There are no accounts and no login.** Everything is stored on the phone, so a fresh install starts with an empty inventory. The [test barcodes](#test-barcodes) and [sample food](#sample-food-to-add) below fill it in a few minutes, with something to try for every feature.
 
-**A test API key is in our Canvas submission.** Recipe suggestions are the only feature that needs one; the key is for Gemini Flash. To enter it:
+**Recipe suggestions need an API key.** No other feature does. Create a free Gemini key in [Google AI Studio](https://aistudio.google.com/app/apikey), then enter it:
 
 1. Open the **Recipes** tab and tap **Set up**.
 2. Choose **Gemini Flash** and paste the key.
@@ -149,7 +147,7 @@ The key is never stored in this repository.
 5. **Donate:** on an active item, tap **Donate it**. To count food as donated, open a place, tick the food you are taking and tap **Mark … as donated**.
    - If you deny location, search a suburb with its state, e.g. "Newtown NSW".
    - Most listed places are in the state capitals.
-6. **Recipes:** with the test key saved, tick some food on the **Recipes** tab and tap **Suggest recipes**. Star one to save it.
+6. **Recipes:** with a key saved, tick some food on the **Recipes** tab and tap **Suggest recipes**. Star one to save it.
 
 ### Test barcodes
 

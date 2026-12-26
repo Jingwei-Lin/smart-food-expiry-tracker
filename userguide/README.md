@@ -167,7 +167,7 @@ Most places listed are in or near the state capitals. If nothing is close by, tr
 
 ## 10. Get recipe ideas for food that needs using up
 
-The app can ask an AI model for simple recipes that use the food you pick. You need a free key for this once. If you're marking this project, use the test key from our Canvas submission instead.
+The app can ask an AI model for simple recipes that use the food you pick. You need a free key for this once.
 
 **Set it up (once):**
 
